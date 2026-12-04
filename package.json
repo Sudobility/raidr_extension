@@ -1,6 +1,6 @@
 {
   "name": "raidr_extension",
-  "version": "0.0.61",
+  "version": "0.0.62",
   "description": "raidr — capture a web app's traffic and runtime for reconstruction",
   "private": true,
   "type": "module",
@@ -17,7 +17,7 @@
     "@sudobility/components": "^5.3.78",
     "@sudobility/design": "^1.1.72",
     "@sudobility/raidr_processor": "^0.1.14",
-    "@sudobility/raidr_types": "^0.1.32",
+    "@sudobility/raidr_types": "^0.1.33",
     "class-variance-authority": "~0.7.1",
     "clsx": "~2.1.1",
     "fflate": "~0.8.3",
